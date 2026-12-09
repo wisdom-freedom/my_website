@@ -15,11 +15,16 @@ nav:
   display_title: true
   display_post_title: true
   # Whether to fix navigation bar
-  fixed: false
+  fixed: true
 
 menu:
-  # Home: / || fas fa-home
-  # List||fas fa-list:
+  Home: / || fas fa-home
+  Research: /categories/research/ || fas fa-flask
+  Reading: /categories/reading/ || fas fa-book-open
+  Life: /categories/life/ || fas fa-leaf
+  Archives: /archives/ || fas fa-archive
+  About: /about/ || fas fa-user
+    # List||fas fa-list:
   #   Music: /music/ || fas fa-music
   #   Movie: /movies/ || fas fa-video
 
@@ -66,7 +71,7 @@ disable_top_img: false
 default_top_img:
 
 # The banner image of index page
-index_img:
+index_img: 'linear-gradient(135deg, #F7F6F2 0%, #EEECE5 100%)'
 
 # The banner image of archive page
 archive_img:
@@ -145,13 +150,13 @@ post_meta:
 # The position of site info, eg: 300px/300em/300rem/10%
 index_site_info_top:
 # The height of top_img, eg: 300px/300em/300rem
-index_top_img_height:
+index_top_img_height: 360px
 
 # The subtitle on homepage
 subtitle:
-  enable: false
+  enable: true
   # Typewriter Effect
-  effect: true
+  effect: false
   # Customize typed.js
   # https://github.com/mattboldt/typed.js/#customization
   typed_option:
@@ -165,7 +170,9 @@ subtitle:
   source: false
   # If you close the typewriter effect, the subtitle will only show the first line of sub
   sub:
-
+    - Stay curious.
+    - Keep exploring.
+    - Wisdom & Freedom
 # Article layout on the homepage
 # 1: Cover on the left, info on the right
 # 2: Cover on the right, info on the left
@@ -174,7 +181,7 @@ subtitle:
 # 5: Info displayed on the cover
 # 6: Masonry layout - Cover on top, info on the bottom
 # 7: Masonry layout - Info displayed on the cover
-index_layout: 3
+index_layout: 6
 
 # Display the article introduction on homepage
 # 1: description
@@ -184,7 +191,7 @@ index_layout: 3
 index_post_content:
   method: 3
   # If you set method to 2 or 3, the length need to config
-  length: 500
+  length: 180
 
 # --------------------------------------
 # Post Settings
@@ -284,15 +291,15 @@ aside:
     category: true
   card_author:
     enable: true
-    description:
+    description: A personal space for research, reading, and reflections.
     button:
       enable: true
       icon: fab fa-github
       text: Follow Me
-      link: https://github.com/xxxxxx
+      link: https://github.com/wisdom-freedom
   card_announcement:
     enable: true
-    content: This is my Blog
+    content: Welcome to Wisdom & Freedom. Stay curious, keep exploring.
   card_recent_post:
     enable: true
     # If set 0 will show all
@@ -760,20 +767,20 @@ site_verification:
 # Theme color for customize
 # Notice: color value must in double quotes like "#000" or may cause error!
 
-# theme_color:
-#   enable: true
-#   main: "#49B1F5"
-#   paginator: "#00c4b6"
-#   button_hover: "#FF7242"
-#   text_selection: "#00c4b6"
-#   link_color: "#99a9bf"
-#   meta_color: "#858585"
-#   hr_color: "#A4D8FA"
-#   code_foreground: "#F47466"
-#   code_background: "rgba(27, 31, 35, .05)"
-#   toc_color: "#00c4b6"
-#   blockquote_padding_color: "#49b1f5"
-#   blockquote_background_color: "#49b1f5"
+theme_color:
+  enable: true
+  main: "#879586"
+  paginator: "#879586"
+  button_hover: "#A3AE9F"
+  text_selection: "#DCE3D9"
+  link_color: "#687D6B"
+  meta_color: "#85847D"
+  hr_color: "#E7E4DC"
+  code_foreground: "#555A53"
+  code_background: "rgba(135, 149, 134, 0.08)"
+  toc_color: "#879586"
+  blockquote_padding_color: "#879586"
+  blockquote_background_color: "rgba(135, 149, 134, 0.08)"
 #   scrollbar_color: "#49b1f5"
 #   meta_theme_color_light: "ffffff"
 #   meta_theme_color_dark: "#0d0d0d"
@@ -824,15 +831,15 @@ beautify:
 # Global font settings
 # Don't modify the following settings unless you know how they work
 font:
-  global_font_size:
-  code_font_size:
-  font_family:
-  code_font_family:
+  global_font_size: 16px
+  code_font_size: 14px
+  font_family: '-apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif'
+  code_font_family: '"Consolas", "Courier New", monospace'
 
 # Font settings for the site title and site subtitle
 blog_title_font:
   font_link:
-  font_family:
+  font_family: 'Georgia, "Times New Roman", serif'
 
 # The setting of divider icon
 hr_icon:
