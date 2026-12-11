@@ -17,13 +17,18 @@ nav:
   # Whether to fix navigation bar
   fixed: true
 
+
 menu:
-  Home: / || fas fa-home
-  Research: /categories/research/ || fas fa-flask
-  Reading: /categories/reading/ || fas fa-book-open
-  Life: /categories/life/ || fas fa-leaf
-  Archives: /archives/ || fas fa-archive
   About: /about/ || fas fa-user
+  Research: /categories/research/ || fas fa-flask
+  Notes: /categories/notes/ || fas fa-book-open
+  Life: /categories/life/ || fas fa-leaf
+  Culture||fas fa-masks-theater:
+    Culture Home: /categories/culture/ || fas fa-globe
+    Books: /categories/books/ || fas fa-book
+    Films: /categories/films/ || fas fa-film
+    Music: /categories/music/ || fas fa-music
+
     # List||fas fa-list:
   #   Music: /music/ || fas fa-music
   #   Movie: /movies/ || fas fa-video
